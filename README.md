@@ -4,11 +4,15 @@ i will try my bestest to update this , please nominate people on my atabook , an
 i will try to nominate people here and there throughout ponytown . 
 # https://thof.straw.page/ Read here !
 # https://thehoofoffame.atabook.org/ nominate here!
+
 WELL KNOWN PLAYERS : (?)
+
 PRETTIEST PONIES : (?)
+
 ONLINE 24/7 : (?)
-# RANDOM TITLES :
- (?)
+
+# RANDOM TITLES : (?)
+
 # CHARACTERS OF PONYTOWN !!
 github.com/ODE-TO-VENUS Pt's Okuyasu Nijimura ★
 
