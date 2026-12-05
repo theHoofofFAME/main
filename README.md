@@ -14,6 +14,6 @@ ONLINE 24/7 : (?)
 # RANDOM TITLES : (?)
 
 # CHARACTERS OF PONYTOWN !!
-github.com/ODE-TO-VENUS Pt's Okuyasu Nijimura ★
+https://github.com/ODE-TO-VENUS Pt's Okuyasu Nijimura ★
 
 https://github.com/Zippercapo Pt's Bruno Bucciarati ★
