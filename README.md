@@ -1,1 +1,4 @@
 Hello there ! this is HOOF OF FAME ! im a page dedicated to a game called ponytown ! 
+i will try my bestest to update this , please nominate people on my atabook , and read the strawpage ! 
+i made this because way too many ponytown nominations are very offline these days esp 2026 everyone lost interest in playing pt!
+i will try to nominate people here and there throughout ponytown . 
