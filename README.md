@@ -2,4 +2,5 @@
 i will try my bestest to update this , please nominate people on my atabook , and read the strawpage ! 
 *i made this because way too many ponytown nominations are very offline these days esp 2026 everyone lost interest in playing pt!*
 i will try to nominate people here and there throughout ponytown . 
-# https://thof.straw.page/ 
+# https://thof.straw.page/ Read here !
+# https://thehoofoffame.atabook.org/ nominate here!
